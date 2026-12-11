@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#173a52">
-  <title>SHOP NAME</title>
+  <meta name="theme-color" content="#eaf4df">
+  <title>Xeniiye</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=M+PLUS+1p:wght@400;500;600;700&family=Yusei+Magic&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=xeniiye-ui-2">
-  <script src="script.js?v=xeniiye-ui-2" defer></script>
+  <link rel="stylesheet" href="style.css?v=xeniiye-ui-3">
+  <link rel="stylesheet" href="site-refresh.css?v=xeniiye-content-1">
+  <script src="script.js?v=xeniiye-content-1" defer></script>
 </head>
 <body>
   <div class="site-frame" id="top">
     <header class="masthead">
-      <div class="masthead-name">SHOP NAME</div>
+      <div class="masthead-name">Xeniiye</div>
       <span class="masthead-separator" aria-hidden="true"></span>
-      <div class="masthead-tag">SUBTITLE HERE</div>
+      <div class="masthead-tag">ARTWORK · COMMISSIONS · SHOP</div>
     </header>
-
     <div class="layout">
       <aside class="nav-column" aria-label="Main navigation">
         <nav class="site-nav">
@@ -31,19 +31,13 @@
           <button class="nav-link nav-feedback" type="button" data-page="feedback"><img src="assets/nav-messages.webp" alt=""><span>Feedback</span></button>
         </nav>
       </aside>
-
       <aside class="utility-column" aria-label="Music player and profile image">
         <section class="music-player" aria-label="Music player">
           <div class="player-face">
             <div class="player-screen">
               <div class="player-leds" aria-hidden="true"><i></i><i></i><i></i></div>
-              <div class="equalizer" aria-hidden="true">
-                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-              </div>
-              <div class="track-copy">
-                <span class="track-title" id="trackTitle">MUSIC TITLE</span>
-                <span class="track-artist" id="trackArtist">ARTIST NAME</span>
-              </div>
+              <div class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="track-copy"><span class="track-title" id="trackTitle">MUSIC TITLE</span><span class="track-artist" id="trackArtist">ARTIST NAME</span></div>
               <input class="progress" id="progress" type="range" min="0" max="1000" value="0" aria-label="Playback progress" disabled>
             </div>
             <div class="player-controls">
@@ -54,39 +48,26 @@
           </div>
           <audio id="siteAudio" preload="metadata" loop></audio>
         </section>
-
         <section class="phone-area" aria-label="Profile image">
-          <div class="phone-shadow" aria-hidden="true"></div>
-          <div class="retro-phone">
+          <div class="phone-shadow" aria-hidden="true"></div><div class="retro-phone">
             <div class="phone-antenna" aria-hidden="true"></div>
             <div class="phone-speaker" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-            <div class="phone-screen-frame">
-              <div class="phone-screen" id="phoneScreen"><span>PROFILE<br>IMAGE</span></div>
-            </div>
-            <div class="phone-hinge" aria-hidden="true"><i></i><i></i><i></i></div>
-            <div class="phone-nav-ring" aria-hidden="true"><span></span></div>
-            <div class="phone-keypad" aria-hidden="true">
-              <span>1</span><span>2</span><span>3</span>
-              <span>4</span><span>5</span><span>6</span>
-              <span>7</span><span>8</span><span>9</span>
-              <span>*</span><span>0</span><span>#</span>
-            </div>
+            <div class="phone-screen-frame"><div class="phone-screen" id="phoneScreen"><span>PROFILE<br>IMAGE</span></div></div>
+            <div class="phone-hinge" aria-hidden="true"><i></i><i></i><i></i></div><div class="phone-nav-ring" aria-hidden="true"><span></span></div>
+            <div class="phone-keypad" aria-hidden="true"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>*</span><span>0</span><span>#</span></div>
             <div class="phone-side-key" aria-hidden="true"></div>
           </div>
         </section>
       </aside>
-
       <main class="content-column">
         <div class="content-topline window-titlebar">
-          <span class="window-app-icon" aria-hidden="true"></span>
-          <span id="currentPage">Home</span>
+          <span class="window-app-icon" aria-hidden="true"></span><span id="currentPage">Home</span>
           <button class="replay-intro" id="replayIntro" type="button">REPLAY INTRO</button>
           <div class="window-controls" aria-hidden="true"><i>−</i><i>□</i><i>×</i></div>
         </div>
         <div class="page-content" id="pageContent" aria-live="polite"></div>
       </main>
     </div>
-
     <footer class="site-footer"><span>Created by Meownii</span></footer>
   </div>
   <section class="intro-screen intro-visible" id="introScreen" role="dialog" aria-modal="true" aria-labelledby="introHeading">
@@ -95,12 +76,8 @@
       <div class="intro-layout">
         <div class="intro-art"><span>IMAGE HERE</span></div>
         <div class="intro-dialogue" id="introDialogue">
-          <h1 id="introHeading">WELCOME...</h1>
-          <p id="introLine">INFO INFO INFO</p>
-          <div class="intro-actions">
-            <button class="intro-advance" id="introAdvance" type="button">CLICK TO CONTINUE</button>
-            <button class="intro-skip" id="introSkip" type="button">SKIP</button>
-          </div>
+          <h1 id="introHeading">WELCOME...</h1><p id="introLine">Hey, you're here!</p>
+          <div class="intro-actions"><button class="intro-advance" id="introAdvance" type="button">CLICK TO CONTINUE</button><button class="intro-skip" id="introSkip" type="button">SKIP</button></div>
         </div>
       </div>
     </div>

@@ -1,0 +1,167 @@
+/* Personal-site refresh: old-web textures, paper panels and responsive reading */
+:root{
+  --paper:#fffdf3;--pink:#eaa2bd;--pink-dark:#bd6389;--mint:#d9efcf;--leaf:#6b9f59;--ink:#354c55;--line:#a9c6b8;
+}
+html{scroll-behavior:smooth}
+body{
+  padding:28px 14px 40px;color:var(--ink);font:400 15px/1.65 "M PLUS 1p",Tahoma,sans-serif;
+  background-color:#f4f3dc;
+  background-image:radial-gradient(circle,#fffdf0 0 3px,transparent 3.5px),radial-gradient(circle,#dce8c8 0 5px,transparent 5.5px),linear-gradient(135deg,#eef3d9,#e5f2e8 55%,#f7ecdf);
+  background-size:18px 18px,36px 36px,auto;background-position:0 0,9px 9px,0 0;
+}
+.site-frame{width:min(1000px,100%);border:2px solid #c987a2;border-radius:16px 16px 8px 8px;background:var(--paper);box-shadow:0 8px 0 #b8d2b5,0 14px 28px #426a5840,inset 0 0 0 4px #fff}
+.site-frame:before{inset:6px;border:1px solid #e7b4c8;border-radius:12px 12px 5px 5px}
+.masthead{
+  min-height:76px;padding:10px 20px;border-bottom:5px double #d885a5;border-radius:14px 14px 0 0;
+  background-color:#e6f2cf;
+  background-image:radial-gradient(circle,#ffffffd9 0 4px,transparent 4.5px),linear-gradient(100deg,#fff8ef,#dff1db);
+  background-size:22px 22px,auto;
+}
+.masthead-name{font:500 29px/1.1 "Yusei Magic",sans-serif;color:#2786a0;text-shadow:1px 1px #fff,2px 3px #b7ddd0}
+.masthead-separator{height:30px;background:#e494b1}
+.masthead-tag{font:600 11px/1.3 "Yusei Magic",sans-serif;letter-spacing:.04em;color:#648b6d}
+.layout{grid-template-columns:128px 174px minmax(0,1fr);gap:12px;padding:15px;background:linear-gradient(180deg,#eef4df,#e6f1e9 42%,#fbf4ea)}
+.site-nav{padding:5px;border:2px solid #d99ab3;border-radius:10px;background:#fffaf1;box-shadow:inset 0 0 0 3px #fff,0 2px 5px #75506220}
+.nav-link{
+  min-height:53px;margin:3px 0;padding:5px 7px;border:1px solid #bfd3c3;border-radius:8px;
+  background:linear-gradient(180deg,#fff 0%,#f7f3df 45%,#dfeccf 100%);color:#47635d;
+  box-shadow:inset 0 1px #fff,0 2px 0 #cbd9c6;font:600 12px/1.2 "Yusei Magic","M PLUS 1p",sans-serif;
+  transition:transform .18s,filter .18s,box-shadow .18s,background .18s;
+}
+.nav-link img{filter:drop-shadow(0 1px 1px #647c7355)}
+.nav-link:hover{transform:translate(2px,-1px);border-color:#8ebbad;background:linear-gradient(#fff,#dcf2e9 48%,#9fd3d5);color:#245a70;box-shadow:inset 0 1px #fff,0 3px 0 #93bcb6}
+.nav-link.active{border-color:#dc89ac;background:linear-gradient(#fff7fc,#f9d6e3 52%,#e7a7c1);color:#8d4e70;box-shadow:inset 0 0 0 2px #fff,0 2px 0 #bd7995}
+.utility-column{gap:11px}
+.music-player{border:2px solid #76aaa4;border-radius:10px;background:linear-gradient(135deg,#e8f4da,#a7d4ca 54%,#f7e8e7);box-shadow:inset 0 0 0 3px #f8fff0,0 3px 0 #a1c5b4}
+.player-face{padding:6px;border:1px solid #8db9a8;background:#eff6df;border-radius:6px}
+.player-screen{border-radius:4px;background:linear-gradient(145deg,#0c5967,#14786b 55%,#235364)}
+.track-copy{font-size:11px}
+.phone-area{min-height:264px}
+.retro-phone{filter:drop-shadow(2px 4px 4px #41685a44)}
+.content-column{overflow:hidden;border:2px solid #d596af;border-radius:11px 11px 5px 5px;background:#fffdf7;box-shadow:inset 0 0 0 3px #f7e7ec,0 2px 0 #c0d4ba}
+.content-topline{
+ min-height:38px;padding:5px 10px;border-bottom:2px solid #9bc6ad;
+ background:linear-gradient(#f9ffff,#d9f2e7 44%,#95c9c7 46%,#e8f1d9);font:600 12px/1.3 "Yusei Magic","M PLUS 1p",sans-serif;
+}
+.page-content{min-height:330px;padding:20px 22px 24px;background:radial-gradient(circle at 10px 10px,#fff 0 1px,transparent 1.4px),linear-gradient(#fffefa,#fffdf5);background-size:16px 16px,auto;font-size:15px;line-height:1.7}
+.page-title{margin-bottom:15px;padding:0 0 8px;border-bottom:2px dotted #d69cb3;color:#397f91;font:500 24px/1.25 "Yusei Magic",sans-serif}
+.home-hero{grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:14px}
+.home-hero-copy{padding:7px 6px 9px 14px;border-left:4px solid #9bc68a}
+.home-hero-copy h2,.about-copy h2,.commission-intro h2,.shop-intro h2{font:500 20px/1.35 "Yusei Magic",sans-serif;color:#bd6389}
+.home-hero-copy p,.home-lower p,.about-copy p,.about-extra p,.shop-intro p,.terms-page p,.terms-page li{font-size:15px;line-height:1.72}
+.banner-placeholder,.image-placeholder{border:2px solid #e3a4be;border-radius:7px;background:linear-gradient(135deg,#f8dce8,#e5f3d7 52%,#cce9e8);box-shadow:inset 0 0 0 4px #fff9f5;color:#855875;font:600 12px/1.4 "Yusei Magic",sans-serif;letter-spacing:.02em}
+.image-placeholder:before{inset:8px;border:1px dashed #ffffffaa}
+.banner-placeholder{min-height:145px}
+.home-lower{grid-template-columns:minmax(0,1fr) 130px;border-top:2px dotted #dfb0c3}
+.shortcut{min-height:31px;border:1px solid #98bca9;border-radius:6px;background:linear-gradient(#fff,#e2f2d9);color:#45665d;font:600 12px/1.25 "Yusei Magic",sans-serif}
+.shortcut:nth-child(2){border-color:#dea0b7;background:linear-gradient(#fff,#f7dfe8)}
+.about-layout{grid-template-columns:minmax(0,1fr) 152px;gap:18px}
+.about-copy{border-color:#80bac2}
+.about-copy h2{margin-bottom:10px}
+.about-extra{margin-top:18px;padding:13px 15px 9px;border-top:2px dotted #98c4a7;background:linear-gradient(110deg,#f1f7e6aa,#fff9f0cc)}
+.about-extra h2{margin:0 0 6px;color:#598c67;font:500 18px/1.4 "Yusei Magic",sans-serif}
+.thanks-note{color:#ad6682;font-family:"Yusei Magic",sans-serif}
+.commission-intro{border-color:#d7a0b5}
+.service-lines{border-color:#99bfaa}
+.service-lines li{min-height:58px;border-color:#c8d8c3}
+.service-name{font-size:14px}
+.service-description{font-size:12px}
+.service-price{font-size:12px}
+.shop-intro{padding:2px 0 12px;border-bottom:2px dotted #d9a1b5}
+.product-row{min-height:92px;border-color:#bed2bb}
+.product-name{font-size:14px}
+.product-desc,.product-price{font-size:12px}
+.shop-link{display:inline-block;margin:12px 0 0;padding:6px 12px;border:1px solid #86b7ac;border-radius:7px;background:linear-gradient(#fff,#d9eee2);color:#326a6a;font:600 13px "Yusei Magic",sans-serif}
+.shop-link:hover{background:linear-gradient(#fff,#f1d3e0);border-color:#d58fab}
+.terms-page{max-width:740px}
+.terms-page>p:first-of-type{margin-top:0}
+.terms-kicker{display:inline-block;margin:0 0 8px;padding:3px 9px;border:1px solid #e5c87a;border-radius:3px;background:#fff5d3;color:#8d6844;font:600 12px "Yusei Magic",sans-serif}
+.term-section{margin:17px 0;padding:0 0 14px;border-bottom:1px dashed #b6cdb5}
+.term-section h2{margin:0 0 8px;color:#46828a;font:500 18px/1.4 "Yusei Magic",sans-serif}
+.term-section h3{margin:10px 0 2px;color:#9f5874;font:600 15px/1.4 "M PLUS 1p",sans-serif}
+.term-section ul{padding-left:21px}
+.term-section li{margin:0 0 5px;padding-left:2px}
+.term-section li::marker{color:#79a987}
+.terms-end{margin-top:20px;padding:12px;border-left:4px solid #d694ae;background:#f9eff0}
+.contact-line{font-size:14px}
+.feedback-line p{font-size:13px}
+.site-footer{min-height:34px;border-radius:0 0 7px 7px;background:linear-gradient(#e7f3db,#abd5cb);font:12px "Yusei Magic",sans-serif}
+.intro-titlebar{background:linear-gradient(#c5eff7,#6dc1df 50%,#2877ba);font:600 12px "Yusei Magic",sans-serif}
+.intro-dialogue h1{font:500 20px/1.3 "Yusei Magic",sans-serif;color:#ae6281}
+.intro-dialogue p{font:400 14px/1.7 "M PLUS 1p",sans-serif}
+.intro-art{background:linear-gradient(135deg,#f7dce7,#e6f2d5 53%,#bfe6e3);border-color:#d998b1;color:#8e5870}
+@media(max-width:850px){
+ .site-frame{width:min(760px,100%)}
+ .layout{grid-template-columns:122px 175px minmax(0,1fr);gap:10px;padding:12px}
+ .page-content{padding:17px 16px}
+}
+@media(max-width:690px){
+ body{padding:12px 8px 28px}
+ .site-frame{width:min(560px,100%)}
+ .layout{grid-template-columns:minmax(0,1fr);gap:10px;padding:10px}
+ .nav-column{order:0}
+ .site-nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px}
+ .nav-link{display:grid;grid-template-rows:27px auto;justify-items:center;gap:1px;min-height:53px;padding:4px 2px;margin:0;text-align:center}
+ .nav-link img{width:24px;height:24px;object-fit:contain}
+ .nav-link span{font-size:10px;line-height:1.1}
+ .utility-column{order:1;display:grid;grid-template-columns:minmax(0,1fr) 112px;align-items:start;gap:8px}
+ .phone-area{min-height:212px;overflow:hidden}
+ .retro-phone{transform:scale(.8);transform-origin:top center}
+ .content-column{order:2}
+ .page-content{min-height:240px;padding:16px 15px 20px;font-size:14px}
+ .page-title{font-size:22px}
+ .home-hero{grid-template-columns:1fr;gap:10px}
+ .banner-placeholder{min-height:135px}
+ .home-lower{grid-template-columns:minmax(0,1fr) 112px}
+ .about-layout{grid-template-columns:minmax(0,1fr) 120px;gap:12px}
+ .about-image{height:150px}
+ .service-lines li{grid-template-columns:4px minmax(0,1fr) auto;gap:7px}
+ .product-row{grid-template-columns:64px minmax(0,1fr);gap:9px}
+ .product-image{width:64px;height:58px}
+ .product-price{grid-column:2}
+ .contact-lines{grid-template-columns:1fr 1fr;gap:0 10px}
+ .intro-layout{grid-template-columns:110px minmax(0,1fr)}
+ .intro-art{min-height:175px}
+}
+@media(max-width:420px){
+ .masthead{min-height:65px;padding:8px 12px;gap:8px}
+ .masthead-name{font-size:23px}
+ .masthead-tag{font-size:9px}
+ .layout{padding:8px}
+ .site-nav{grid-template-columns:repeat(4,minmax(0,1fr));padding:4px}
+ .nav-link{min-height:49px}
+ .nav-link img{width:22px;height:22px}
+ .nav-link span{font-size:9px}
+ .utility-column{grid-template-columns:minmax(0,1fr) 100px}
+ .phone-area{min-height:192px}
+ .retro-phone{transform:scale(.72)}
+ .page-content{padding:14px 12px 18px}
+ .home-lower{grid-template-columns:minmax(0,1fr) 102px;gap:8px}
+ .about-layout{grid-template-columns:minmax(0,1fr) 104px;gap:9px}
+ .about-image{height:128px}
+ .about-copy{padding-left:10px}
+ .about-copy h2{font-size:17px}
+ .home-hero-copy h2{font-size:19px}
+ .intro-screen{padding:10px}
+ .intro-layout{grid-template-columns:82px minmax(0,1fr);gap:7px;padding:7px}
+ .intro-art{min-height:145px}
+ .intro-dialogue{padding:9px}
+ .intro-dialogue h1{font-size:15px}
+ .intro-dialogue p{font-size:12px}
+ .intro-actions button{font-size:9px}
+}
+@media(max-width:340px){
+ .nav-link span{font-size:8px}
+ .nav-link{min-height:46px}
+ .page-content{padding-left:10px;padding-right:10px}
+ .about-layout{grid-template-columns:1fr}
+ .about-image{width:100%;height:auto;aspect-ratio:1}
+ .service-lines li{grid-template-columns:4px minmax(0,1fr);gap:7px}
+ .service-price{grid-column:2}
+ .product-row{grid-template-columns:58px minmax(0,1fr)}
+ .intro-layout{grid-template-columns:72px minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}
+}
